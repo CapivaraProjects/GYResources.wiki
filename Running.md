@@ -11,4 +11,6 @@ And you'll see something like:
  * Debugger is active!
 ```
 
+Access [http://127.0.0.1:8888/api](http://127.0.0.1:8888/api) and you can access a documentation page
+
 We'll create a docker container make things more easy
